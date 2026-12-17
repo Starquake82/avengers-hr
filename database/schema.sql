@@ -56,6 +56,8 @@ CREATE TABLE IF NOT EXISTS users (
     email_opt_in    TINYINT(1) NOT NULL DEFAULT 1,
     push_opt_in     TINYINT(1) NOT NULL DEFAULT 1,
     can_post_notices TINYINT(1) NOT NULL DEFAULT 0 COMMENT 'Grants HR/designated staff permission to publish Official Notices',
+    qs_role          ENUM('NONE', 'VIEWER', 'GIFTING_TEAM', 'DIRECTOR') NOT NULL DEFAULT 'NONE',
+    qs_can_view_costs TINYINT(1) NOT NULL DEFAULT 0,
     created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     INDEX idx_users_role_active (role, is_active),
