@@ -19,14 +19,14 @@ INSERT INTO company_settings (
 
 -- Seed Users (Dedicated System HR Admin separated from Pepper Potts's personal Employee account)
 INSERT INTO users (id, emp_code, mobile, pin_hash, full_name, email, department, designation, role, saturday_batch, joining_date, must_change_pin, is_active) VALUES
-(1, 'STARK-001', '9822000001', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'Tony Stark', 'tony@starkindustries.demo', 'Leadership', 'Managing Director', 'DIRECTOR', 'BATCH_A', '2018-01-01', 0, 1),
-(2, 'STARK-002', '9822000002', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'Steve Rogers', 'steve@starkindustries.demo', 'Leadership', 'Creative Director', 'DIRECTOR', 'BATCH_B', '2018-01-01', 0, 1),
-(3, 'SYS-ADM', '9822000000', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'J.A.R.V.I.S. HR Admin', 'jarvis@starkindustries.demo', 'Administration', 'System Admin Account', 'ADMIN', 'ALL_WORK', '2018-01-01', 0, 1),
-(4, 'STARK-011', '9822000011', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'Bruce Banner', 'bruce@starkindustries.demo', 'R&D Labs', 'Principal R&D Architect', 'EMPLOYEE', 'BATCH_A', '2023-06-15', 0, 1),
-(5, 'STARK-012', '9822000012', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'Natasha Romanoff', 'natasha@starkindustries.demo', 'Brand Strategy', 'Senior Brand Strategist', 'EMPLOYEE', 'BATCH_B', '2022-03-01', 0, 1),
-(6, 'STARK-013', '9822000013', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'Thor Odinson', 'thor@starkindustries.demo', 'R&D Labs', 'Field Production Lead', 'EMPLOYEE', 'BATCH_A', '2024-01-10', 0, 1),
-(7, 'STARK-014', '9822000014', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'Wanda Maximoff', 'wanda@starkindustries.demo', 'Events & Films', 'Account Manager', 'EMPLOYEE', 'BATCH_B', '2025-07-01', 0, 1),
-(8, 'STARK-003', '9822000015', '$2y$10$wH8rR4K1kV3L0P6sH9e2XO2oJ7m9Q0r5V4z9W6G1b2K3f4H5i6J7K', 'Pepper Potts', 'pepper@starkindustries.demo', 'HR & Operations', 'HR & Operations Manager', 'EMPLOYEE', 'BATCH_A', '2020-04-01', 0, 1)
+(1, 'STARK-001', '9822000001', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'Tony Stark', 'tony@starkindustries.demo', 'Leadership', 'Managing Director', 'DIRECTOR', 'BATCH_A', '2018-01-01', 0, 1),
+(2, 'STARK-002', '9822000002', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'Steve Rogers', 'steve@starkindustries.demo', 'Leadership', 'Creative Director', 'DIRECTOR', 'BATCH_B', '2018-01-01', 0, 1),
+(3, 'SYS-ADM', '9822000000', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'J.A.R.V.I.S. HR Admin', 'jarvis@starkindustries.demo', 'Administration', 'System Admin Account', 'ADMIN', 'ALL_WORK', '2018-01-01', 0, 1),
+(4, 'STARK-011', '9822000011', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'Bruce Banner', 'bruce@starkindustries.demo', 'R&D Labs', 'Principal R&D Architect', 'EMPLOYEE', 'BATCH_A', '2023-06-15', 0, 1),
+(5, 'STARK-012', '9822000012', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'Natasha Romanoff', 'natasha@starkindustries.demo', 'Brand Strategy', 'Senior Brand Strategist', 'EMPLOYEE', 'BATCH_B', '2022-03-01', 0, 1),
+(6, 'STARK-013', '9822000013', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'Thor Odinson', 'thor@starkindustries.demo', 'R&D Labs', 'Field Production Lead', 'EMPLOYEE', 'BATCH_A', '2024-01-10', 0, 1),
+(7, 'STARK-014', '9822000014', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'Wanda Maximoff', 'wanda@starkindustries.demo', 'Events & Films', 'Account Manager', 'EMPLOYEE', 'BATCH_B', '2025-07-01', 0, 1),
+(8, 'STARK-003', '9822000015', '$2y$10$Rb4RhL9sIGVS9kRlWvOJIu47.l5dx9AOfzbqB1B16GPnEG26w9GYm', 'Pepper Potts', 'pepper@starkindustries.demo', 'HR & Operations', 'HR & Operations Manager', 'EMPLOYEE', 'BATCH_A', '2020-04-01', 0, 1)
 ON DUPLICATE KEY UPDATE full_name = VALUES(full_name);
 
 -- 2026 Stark Industries Company Holidays
