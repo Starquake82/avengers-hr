@@ -1,0 +1,46 @@
+# AvengersAssemble — Apache (.htaccess) Configuration
+Options -Indexes
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Enforce HTTPS (Required for PWA Install & Web Push Notifications)
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteCond %{HTTP_HOST} !^localhost [NC]
+    RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # Block direct web access to sensitive config, SQL, cron, docs, local-data, archives, and internal library files
+    RewriteRule ^api/config(\.sample)?\.php$ - [F,L]
+    RewriteRule ^api/(lib|controllers)/ - [F,L]
+    RewriteRule ^database/ - [F,L]
+    RewriteRule ^cron/ - [F,L]
+    RewriteRule ^local-data/ - [F,L]
+    RewriteRule ^docs/ - [F,L]
+    RewriteRule \.(ps1|md|sql|log|bak|swp|zip|csv|xlsx|xls)$ - [F,L]
+    RewriteRule ^\.env - [F,L]
+
+    # Route /api/* requests to /api/index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^api/(.*)$ api/index.php?route=$1 [QSA,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+
+    # Ensure Service Worker is never stale-cached by browser
+    <FilesMatch "^sw\.js$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Service-Worker-Allowed "/"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>

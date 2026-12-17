@@ -1,0 +1,18 @@
+# Private server config & real employee data — NEVER commit or make public
+api/config.php
+*.csv
+*.xlsx
+*.xls
+local-data/
+ornate-teamsync-*.zip
+.env
+.env.*
+
+# Database dumps, backups, logs & OS metadata (tracked schema/seed .sql files in database/ remain included)
+*.sql.gz
+*backup*.sql
+*dump*.sql
+*.bak
+*.log
+.DS_Store
+Thumbs.db
